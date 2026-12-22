@@ -10,3 +10,4 @@ version: "1.0.0"
 date-released: "2026-12-23"
 license: MIT
 repository-code: "https://github.com/xuehe0221-stack/directed-hodge-quasimetric"
+doi: "10.5281/zenodo.25535653"
