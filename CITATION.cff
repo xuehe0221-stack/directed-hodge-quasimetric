@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software or its theoretical proofs, please cite it as below."
+title: "Directed Hodge-Quasimetric Tomography"
+type: software
+authors:
+  - family-names: "Xue"
+    given-names: "Zhenji"
+    orcid: "https://orcid.org/0009-0008-2479-7348"
+version: "1.0.0"
+date-released: "2026-12-23"
+license: MIT
+repository-code: "https://github.com/xuehe0221-stack/directed-hodge-quasimetric"

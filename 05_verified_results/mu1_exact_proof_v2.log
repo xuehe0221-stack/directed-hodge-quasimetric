@@ -1,0 +1,21 @@
+================================================================================
+LAYER 2 (FIRST-PRINCIPLES SYMPY DERIVATION FOR ALL INTEGERS L >= 5)
+================================================================================
+  self (3v, 3same, 0opp)   | count = 1                      | P_{c,0} = 3*(L - 1)/(L*(L - 2))
+  rev  (3v, 0same, 3opp)   | count = 1                      | P_{c,0} = 3/(L*(L - 2))
+  same (2v, 1same, 0opp)   | count = 3*L - 9                | P_{c,0} = (L**2 - 5*L + 3)/(L*(L - 3)*(L - 2))
+  opp  (2v, 0same, 1opp)   | count = 3*L - 9                | P_{c,0} = -3/(L*(L - 3)*(L - 2))
+  1vtx (1v, 0same, 0opp)   | count = (L - 4)*(3*L - 9)      | P_{c,0} = -(L - 5)/((L - 4)*(L - 3)*(L - 2))
+  disj (0v, 0same, 0opp)   | count = (L - 5)*(L - 4)*(L - 3)/3 | P_{c,0} = 3/((L - 4)*(L - 3)*(L - 2))
+  (a) Total cycle partition = L*(L - 2)*(L - 1)/3  [VERIFIED]
+  (b) Symbolic idempotency sum_c P_{0,c}^2 - P_{0,0} = 0  [VERIFIED]
+  (c) Theorem D6 exact closed form (ALL L >= 5): mu_1(M_dir) = 7*(L**2 - 5*L + 3)/(3*(L - 1))  [Q.E.D.]
+
+================================================================================
+LAYER 1 (EXACT FRACTION MATRIX CROSS-CHECK, L = 5..9)
+================================================================================
+  L= 5: ALL  20 entries EXACT | mu_1 = 7/4 (1.750000)
+  L= 6: ALL  40 entries EXACT | mu_1 = 21/5 (4.200000)
+  L= 7: ALL  70 entries EXACT | mu_1 = 119/18 (6.611111)
+  L= 8: ALL 112 entries EXACT | mu_1 = 9 (9.000000)
+  L= 9: ALL 168 entries EXACT | mu_1 = 91/8 (11.375000)
