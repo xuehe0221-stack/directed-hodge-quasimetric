@@ -1,0 +1,21 @@
+{
+  "title": "Directed Hodge-Quasimetric Tomography: Matrix-Free O(L^3) Spectral ADMM, Lean 4 Proofs, and NYC TLC Benchmarks",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Xue, Zhenji",
+      "orcid": "0009-0008-2479-7348"
+    }
+  ],
+  "keywords": [
+    "Directed graphs",
+    "Hodge decomposition",
+    "Quasimetric tomography",
+    "Convex optimization",
+    "ADMM",
+    "Urban transportation",
+    "Lean 4",
+    "NYC TLC"
+  ]
+}
