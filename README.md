@@ -1,6 +1,7 @@
 # Directed Hodge–Quasimetric Tomography
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25535653.svg)](https://doi.org/10.5281/zenodo.25535653)
+[![Hugging Face Dataset](https://img.shields.io/badge/HuggingFace-Dataset-FFD21E?logo=huggingface&logoColor=000)](https://huggingface.co/datasets/Zhenji-Xue/nyc-tlc-directed-hodge-benchmark)
 
 **Matrix-free $O(L^3)$ baseline travel-time recovery and directed congestion decoupling from cyclic loop observations on asymmetric road networks.**
 
